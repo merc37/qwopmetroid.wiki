@@ -1,1 +1,2 @@
-Welcome to the qwopmetroid wiki!
+Welcome to the qwometroid wiki!
+About
