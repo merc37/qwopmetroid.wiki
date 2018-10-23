@@ -1,2 +1,2 @@
 Welcome to the qwopmetroid wiki!
-This is a game creayed by members of the Creation of Games Society Rutgers. It is a restricted 2D map platformer game, and we aim to make it a game that rewards skill and careful timing. We plan to add a number of bonus and hidden levels as well! We plan to release the game for free. Also, we have not decided on a name yet, so feel free to suggest one!
+This is a game creayed by members of the Creation of Games Society Rutgers. It is a restricted 2D map platformer game made in unity, and we aim to make it a game that rewards skill and careful timing. We plan to add a number of bonus and hidden levels as well! We plan to release the game for free. Also, we have not decided on a name yet, so feel free to suggest one!
